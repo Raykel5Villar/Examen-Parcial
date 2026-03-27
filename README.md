@@ -17,5 +17,5 @@ Los datos provienen de archivos locales `.json`.
 ##  Ejecución
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/usuario/guaguatime.git
+   git clone https://github.com/Raykel5Villar/Examen-Parcial.git
    cd guaguatime
