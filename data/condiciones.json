@@ -1,0 +1,6 @@
+[
+  { "nombre": "Lluvia", "tiempo_pct": 20, "costo_extra": 10 },
+  { "nombre": "Hora Pico", "tiempo_pct": 30, "costo_extra": 15 },
+  { "nombre": "Huelga", "tiempo_pct": 100, "costo_extra": 50 },
+  { "nombre": "Accidente", "tiempo_pct": 50, "costo_extra": 25 }
+]

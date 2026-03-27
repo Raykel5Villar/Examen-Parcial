@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GuaguaTime RD</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>GuaguaTime RD</h1>
+            <nav>
+            <button class="botones1" id="boton_idioma">ES/EN</button>
+            <button class="botones1" id="boton_tema">Blanco/Oscuro</button>
+            </nav>
+        </header>
+
+        <main>
+            
+            <section>
+                <h3 id="eliga_origen"> Eliga Su Origen y Destino</h3>
+                <form id="ruta_formulario">
+                    <label id="label_origen" for="origen">Origen:</label>
+                    <input id="origen" name="origen" list="barrios" required>
+                    <label id="label_destino" for="destino">Destino:</label>
+
+                    <input id="destino" name="destino" list="barrios" required>
+                    <datalist id="barrios"></datalist>
+                    <button type="submit">Buscar rutas</button>
+                </form>
+            
+                <h4 id="cond_activas">Condiciones Activas</h4>
+                <div class="condiciones" id="condiciones"></div>
+            </section>
+            
+            <section class="oculto" id="results">
+                <h3 id="results1">Resultados De Busqueda</h3>
+            </section>
+            
+            <section id="favoritos">
+                <h3 id="favorito">Favoritos</h3>
+                <button id="favoritos_boton" type="submit">Mostrar Favoritos</button>
+            </section>
+            
+        </main>
+
+        <footer>
+            <p>Examen parcial — Raykel Villar 100525552 - 3/27/2026</p>
+        </footer>
+
+        <script type="module" src="app.js"></script>
+    </body>
+</html>

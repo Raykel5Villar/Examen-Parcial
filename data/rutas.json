@@ -1,0 +1,81 @@
+[
+  { "id": "r1", "origen": "Los Mina", "destino": "Piantini", "tipo": "Moto Concho", "tiempo_min": 28, "costo": 200 },
+  { "id": "r2", "origen": "Los Mina", "destino": "Piantini", "tipo": "Guagua", "tiempo_min": 55, "costo": 75 },
+  { "id": "r3", "origen": "Los Mina", "destino": "Piantini", "tipo": "OMSA", "tiempo_min": 75, "costo": 35 },
+
+  { "id": "r4", "origen": "Los Mina", "destino": "Los Ríos", "tipo": "Moto Concho", "tiempo_min": 32, "costo": 220 },
+  { "id": "r5", "origen": "Los Mina", "destino": "Los Ríos", "tipo": "Guagua", "tiempo_min": 65, "costo": 90 },
+  { "id": "r6", "origen": "Los Mina", "destino": "Los Ríos", "tipo": "OMSA", "tiempo_min": 85, "costo": 35 },
+
+  { "id": "r7", "origen": "Los Mina", "destino": "Las Americas", "tipo": "Moto Concho", "tiempo_min": 35, "costo": 230 },
+  { "id": "r8", "origen": "Los Mina", "destino": "Las Americas", "tipo": "Guagua", "tiempo_min": 70, "costo": 80 },
+  { "id": "r9", "origen": "Los Mina", "destino": "Las Americas", "tipo": "OMSA", "tiempo_min": 95, "costo": 35 },
+
+  { "id": "r10", "origen": "Los Mina", "destino": "Zona Universitaria", "tipo": "Moto Concho", "tiempo_min": 25, "costo": 180 },
+  { "id": "r11", "origen": "Los Mina", "destino": "Zona Universitaria", "tipo": "Guagua", "tiempo_min": 50, "costo": 70 },
+  { "id": "r12", "origen": "Los Mina", "destino": "Zona Universitaria", "tipo": "OMSA", "tiempo_min": 75, "costo": 35 },
+
+  { "id": "r13", "origen": "Piantini", "destino": "Los Mina", "tipo": "Moto Concho", "tiempo_min": 30, "costo": 200 },
+  { "id": "r14", "origen": "Piantini", "destino": "Los Mina", "tipo": "Guagua", "tiempo_min": 60, "costo": 75 },
+  { "id": "r15", "origen": "Piantini", "destino": "Los Mina", "tipo": "OMSA", "tiempo_min": 80, "costo": 35 },
+
+  { "id": "r16", "origen": "Piantini", "destino": "Los Ríos", "tipo": "Moto Concho", "tiempo_min": 18, "costo": 120 },
+  { "id": "r17", "origen": "Piantini", "destino": "Los Ríos", "tipo": "Guagua", "tiempo_min": 35, "costo": 50 },
+  { "id": "r18", "origen": "Piantini", "destino": "Los Ríos", "tipo": "OMSA", "tiempo_min": 55, "costo": 35 },
+
+  { "id": "r19", "origen": "Piantini", "destino": "Las Americas", "tipo": "Moto Concho", "tiempo_min": 40, "costo": 250 },
+  { "id": "r20", "origen": "Piantini", "destino": "Las Americas", "tipo": "Guagua", "tiempo_min": 75, "costo": 90 },
+  { "id": "r21", "origen": "Piantini", "destino": "Las Americas", "tipo": "OMSA", "tiempo_min": 95, "costo": 35 },
+
+  { "id": "r22", "origen": "Piantini", "destino": "Zona Universitaria", "tipo": "Moto Concho", "tiempo_min": 12, "costo": 100 },
+  { "id": "r23", "origen": "Piantini", "destino": "Zona Universitaria", "tipo": "Guagua", "tiempo_min": 25, "costo": 40 },
+  { "id": "r24", "origen": "Piantini", "destino": "Zona Universitaria", "tipo": "OMSA", "tiempo_min": 35, "costo": 35 },
+
+  { "id": "r25", "origen": "Los Ríos", "destino": "Los Mina", "tipo": "Moto Concho", "tiempo_min": 30, "costo": 220 },
+  { "id": "r26", "origen": "Los Ríos", "destino": "Los Mina", "tipo": "Guagua", "tiempo_min": 65, "costo": 90 },
+  { "id": "r27", "origen": "Los Ríos", "destino": "Los Mina", "tipo": "OMSA", "tiempo_min": 75, "costo": 35 },
+
+  { "id": "r28", "origen": "Los Ríos", "destino": "Piantini", "tipo": "Moto Concho", "tiempo_min": 18, "costo": 120 },
+  { "id": "r29", "origen": "Los Ríos", "destino": "Piantini", "tipo": "Guagua", "tiempo_min": 35, "costo": 50 },
+  { "id": "r30", "origen": "Los Ríos", "destino": "Piantini", "tipo": "OMSA", "tiempo_min": 45, "costo": 35 },
+
+  { "id": "r31", "origen": "Los Ríos", "destino": "Las Americas", "tipo": "Moto Concho", "tiempo_min": 45, "costo": 280 },
+  { "id": "r32", "origen": "Los Ríos", "destino": "Las Americas", "tipo": "Guagua", "tiempo_min": 80, "costo": 100 },
+  { "id": "r33", "origen": "Los Ríos", "destino": "Las Americas", "tipo": "OMSA", "tiempo_min": 90, "costo": 35 },
+
+  { "id": "r34", "origen": "Los Ríos", "destino": "Zona Universitaria", "tipo": "Moto Concho", "tiempo_min": 20, "costo": 150 },
+  { "id": "r35", "origen": "Los Ríos", "destino": "Zona Universitaria", "tipo": "Guagua", "tiempo_min": 40, "costo": 60 },
+  { "id": "r36", "origen": "Los Ríos", "destino": "Zona Universitaria", "tipo": "OMSA", "tiempo_min": 50, "costo": 300 },
+
+  { "id": "r37", "origen": "Las Americas", "destino": "Los Mina", "tipo": "Moto Concho", "tiempo_min": 35, "costo": 230 },
+  { "id": "r38", "origen": "Las Americas", "destino": "Los Mina", "tipo": "Guagua", "tiempo_min": 70, "costo": 80 },
+  { "id": "r39", "origen": "Las Americas", "destino": "Los Mina", "tipo": "OMSA", "tiempo_min": 80, "costo": 35 },
+
+  { "id": "r40", "origen": "Las Americas", "destino": "Piantini", "tipo": "Moto Concho", "tiempo_min": 42, "costo": 260 },
+  { "id": "r41", "origen": "Las Americas", "destino": "Piantini", "tipo": "Guagua", "tiempo_min": 75, "costo": 90 },
+  { "id": "r42", "origen": "Las Americas", "destino": "Piantini", "tipo": "OMSA", "tiempo_min": 85, "costo": 35 },
+
+  { "id": "r43", "origen": "Las Americas", "destino": "Los Ríos", "tipo": "Moto Concho", "tiempo_min": 45, "costo": 280 },
+  { "id": "r44", "origen": "Las Americas", "destino": "Los Ríos", "tipo": "Guagua", "tiempo_min": 85, "costo": 100 },
+  { "id": "r45", "origen": "Las Americas", "destino": "Los Ríos", "tipo": "OMSA", "tiempo_min": 95, "costo": 35 },
+
+  { "id": "r46", "origen": "Las Americas", "destino": "Zona Universitaria", "tipo": "Moto Concho", "tiempo_min": 38, "costo": 240 },
+  { "id": "r47", "origen": "Las Americas", "destino": "Zona Universitaria", "tipo": "Guagua", "tiempo_min": 70, "costo": 85 },
+  { "id": "r48", "origen": "Las Americas", "destino": "Zona Universitaria", "tipo": "OMSA", "tiempo_min": 80, "costo": 35 },
+
+  { "id": "r49", "origen": "Zona Universitaria", "destino": "Los Mina", "tipo": "Moto Concho", "tiempo_min": 25, "costo": 180 },
+  { "id": "r50", "origen": "Zona Universitaria", "destino": "Los Mina", "tipo": "Guagua", "tiempo_min": 50, "costo": 70 },
+  { "id": "r51", "origen": "Zona Universitaria", "destino": "Los Mina", "tipo": "OMSA", "tiempo_min": 60, "costo": 35 },
+
+  { "id": "r52", "origen": "Zona Universitaria", "destino": "Piantini", "tipo": "Moto Concho", "tiempo_min": 12, "costo": 100 },
+  { "id": "r53", "origen": "Zona Universitaria", "destino": "Piantini", "tipo": "Guagua", "tiempo_min": 25, "costo": 40 },
+  { "id": "r54", "origen": "Zona Universitaria", "destino": "Piantini", "tipo": "OMSA", "tiempo_min": 35, "costo": 35 },
+
+  { "id": "r55", "origen": "Zona Universitaria", "destino": "Los Ríos", "tipo": "Moto Concho", "tiempo_min": 20, "costo": 150 },
+  { "id": "r56", "origen": "Zona Universitaria", "destino": "Los Ríos", "tipo": "Guagua", "tiempo_min": 40, "costo": 60 },
+  { "id": "r57", "origen": "Zona Universitaria", "destino": "Los Ríos", "tipo": "OMSA", "tiempo_min": 50, "costo": 35 },
+
+  { "id": "r58", "origen": "Zona Universitaria", "destino": "Las Americas", "tipo": "Moto Concho", "tiempo_min": 38, "costo": 240 },
+  { "id": "r59", "origen": "Zona Universitaria", "destino": "Las Americas", "tipo": "Guagua", "tiempo_min": 70, "costo": 85 },
+  { "id": "r60", "origen": "Zona Universitaria", "destino": "Las Americas", "tipo": "OMSA", "tiempo_min": 80, "costo": 35 }
+]

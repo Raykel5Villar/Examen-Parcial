@@ -1,0 +1,37 @@
+{
+  "es": {
+    "buscar": "Buscar rutas",
+    "tiempo": "Tiempo",
+    "costo": "Costo",
+    "label_origen": "Origen:",
+    "label_destino": "Destino:",
+    "boton_tema": "Blanco/Oscuro",
+    "Guardar Favorito": "Guardar Favorito",
+    "eliga_origen": "Eliga Su Origen y Destino",
+    "cond_activas": "Condiciones Activas",
+    "Condicion": "Condicion",
+    "tiempo_adicional": "Tiempo Adicional",
+    "costo_adicional": "Costo Adicional",
+    "favorito": "Favoritos",
+    "favoritos_boton": "Mostrar Favoritos",
+    "results1": "Resultados De Busqueda"
+    
+  },
+  "en": {
+    "buscar": "Search routes",
+    "tiempo": "Time",
+    "costo": "Cost",
+    "label_origen": "Origin:",
+    "label_destino": "Destination:",
+    "boton_tema": "White/Dark",
+    "Guardar Favorito": "Save Favorite",
+    "eliga_origen": "Choose your origin and destination",
+    "cond_activas": "Active Conditions",
+    "Condicion": "Condition",
+    "tiempo_adicional": "Additional Time",
+    "costo_adicional": "Additional Cost",
+    "favorito": "Favorites",
+    "favoritos_boton": "Show Favorites",
+    "results1": "Search Results"
+  }
+}
