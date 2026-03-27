@@ -1,6 +1,6 @@
 # GuaguaTime RD — Simulador de rutas y costos del transporte publico
 
-## 📌 Descripción
+##  Descripción
 Aplicacion web responsive que permite simular rutas de transporte publico y privado en Santo Domingo (concho, guagua, OMSA).  
 El usuario puede:
 - Elegir origen y destino entre sectores.
@@ -14,7 +14,7 @@ Los datos provienen de archivos locales `.json`.
 
 ---
 
-## 🚀 Ejecución
+##  Ejecución
 1. Clona el repositorio:
    ```bash
    git clone https://github.com/usuario/guaguatime.git
